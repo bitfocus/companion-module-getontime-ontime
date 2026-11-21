@@ -121,7 +121,7 @@ export function createProgressFeedbacks(state: OntimeState): CompanionFeedbackDe
 					type: 'number',
 					id: 'index',
 					label: 'Index',
-					tooltip: 'this buttons index in the array',
+					tooltip: "This button's index in the array",
 					default: 1,
 					min: 1,
 					max: 8,

@@ -42,7 +42,7 @@ const teleprompterVariables: CompanionVariableDefinitions = {
 	[variableId.TeleprompterPlayback]: { name: 'Teleprompter Playback state' },
 	[variableId.TeleprompterMode]: { name: 'Teleprompter hold mode' },
 	[variableId.TeleprompterSpeed]: { name: 'Teleprompter speed (Lines per minute)' },
-	[variableId.TeleprompterEnded]: { name: 'Teleprompter is holding at end of' },
+	[variableId.TeleprompterEnded]: { name: 'Teleprompter is holding at end' },
 }
 
 /**
