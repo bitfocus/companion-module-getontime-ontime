@@ -8,8 +8,8 @@ This module gives control over Ontime leveraging its [WebSockets API](https://do
 
 ## Connecting to Ontime
 
-To connect companion to Ontime you will need to provide the module with an address to Ontime's server. \
-This can be a IP address in your local network, localhost (if you are running everything in the same machine) or a URL for Ontime Cloud.
+To connect Companion to Ontime you will need to provide the module with an address to Ontime's server. \
+This can be an IP address in your local network, localhost (if you are running everything on the same machine) or a URL for Ontime Cloud.
 
 Ontime provides an interface to generate these links:
 
@@ -17,10 +17,9 @@ Ontime provides an interface to generate these links:
 2. Select `Companion` as `Ontime view`
 3. If your stage is behind a password, activate the `Authenticate` toggle
 4. Click the `Create share link` button which adds the address to your clipboard
+5. Back in Companion, you can now insert the copied address in the `Ontime server address` field
 
-5. Back to Companion, you can now insert the copied address in the `Ontime server address` field
-
-> in the case of "Bad configuration" error the module will stop retying the connection, manually restart it to try again
+> In the case of a "Bad configuration" error, the module will stop retrying the connection. Manually restart it to try again.
 
 ## Links
 
@@ -30,28 +29,24 @@ Read the docs at [http://docs.getontime.no](https://docs.getontime.no/) \
 Follow Ontime's development on [GitHub](https://github.com/cpvalente/ontime) \
 Join the [discord community](https://discord.com/invite/eje3CSUEXm)
 
-### New for module version 5.5.0-beta.1
+### New for module version 5.5.0
 
-- Teleprompter actions: play/pause/toggle, set and change speed, scroll, stop mode
-- Teleprompter feedbacks: playback state, hold mode, holding at end
+- Teleprompter actions: play/pause/toggle, set and change speed, scroll, stop mode, blackout
+- Teleprompter feedbacks: playback state, hold mode, holding at end, blackout
 - Teleprompter variables: playback, mode, speed, holding at end
+- Teleprompter presets, including blackout
 - New variable for the elapsed time since the active timer started
-
-### New for module version 5.4.2-beta.2
-
-> Beta release: please report any issues on GitHub before this is promoted to a stable release.
-
 - Connection no longer silently dies after hours: dead connections are detected within a few seconds and reconnected
 - Changing the server address in the config now reconnects without restarting the module
 - Hostnames with port (e.g. `ontime.local:4001`) are accepted as server address
+- Custom field feedback picks up changes to custom fields without reconnecting
+- Added missing `group_now_custom_*` variables
 - Fixed "Next Event" targeting the current event in the change action and custom field feedback
 - Fixed negative times with an hour part (e.g. `-01:30:00`) being parsed with the wrong sign
 - Fixed `timer_current_hms` showing a wrong value for one second at every minute change
-- Added missing `group_now_custom_*` variables
 - Fixed playback toggle into roll mode pausing the timer instead
 - Fixed message feedback never matching when no secondary source is selected
 - Fixed migration of configs from module version 4 and of message actions from before 5.2
-- Custom field feedback picks up changes to custom fields without reconnecting
 
 ### New for module version 5.4.1
 

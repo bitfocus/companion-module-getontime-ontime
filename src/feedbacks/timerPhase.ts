@@ -18,7 +18,7 @@ export function createTimerPhaseFeedback(state: OntimeState): CompanionFeedbackD
 		[feedbackId.TimerPhase]: {
 			type: 'boolean',
 			name: 'Timer phase',
-			description: "Timer phase use Ontime's warn and danger times to change colour depending on timer progress",
+			description: "Timer phase uses Ontime's warn and danger times to change colour depending on timer progress",
 			defaultStyle: {
 				color: White,
 				bgcolor: DangerRed,
